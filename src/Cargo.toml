@@ -1,0 +1,9 @@
+[package]
+name = "trabalho_unifecaf"
+version = "0.1.0"
+edition = "2026"
+authors = ["YanGabrielMoriguchi"]
+description = "Sistema de busca e recomendação utilizando Grafos e HashMaps para o case MegaStore."
+
+[dependencies]
+# Nenhuma dependência externa necessária para a PoC inicial
